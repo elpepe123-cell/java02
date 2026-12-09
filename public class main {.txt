@@ -1,0 +1,13 @@
+public class main {
+
+    public void static main(String[] args)
+
+        System.out.println("Hola mundo");
+
+    }
+
+public class main {
+	public static void main (String[] args)
+	system.out.println("hola mundo");
+    }
+}
